@@ -1,0 +1,19 @@
+@import url('https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-sans: "Nunito", ui-sans-serif, system-ui, sans-serif;
+  --color-pastel-green: #d1fae5;
+  --color-pastel-yellow: #fef08a;
+  --color-pastel-orange: #ffedd5;
+  --color-pastel-blue: #e0f2fe;
+  --color-brand-green: #10b981;
+  --color-brand-orange: #f97316;
+  --color-brand-blue: #0ea5e9;
+  --color-soft-bg: #fafaf9;
+}
+
+body {
+  background-color: var(--color-soft-bg);
+  color: #3f3f46;
+}

@@ -1,0 +1,6 @@
+{
+  "name": "Leelou Baby Food",
+  "description": "Site vitrine pour Leelou Baby Food, nutrition infantile 100% naturelle au Cameroun.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
