@@ -1,6 +1,6 @@
 import React, { useState, useEffect } from 'react';
 import { Link, Outlet, useLocation } from 'react-router-dom';
-import { Menu, X, Baby, Phone, MapPin, Instagram, Facebook, Send, Mail, Shield, CheckCircle, ArrowRight } from 'lucide-react';
+import { Menu, X, Phone, MapPin, Instagram, Facebook, Send, Mail, Shield, CheckCircle, ArrowRight } from 'lucide-react';
 
 export default function Layout() {
   const [isMobileMenuOpen, setIsMobileMenuOpen] = useState(false);
@@ -44,18 +44,12 @@ export default function Layout() {
           <div className="flex h-16 justify-between items-center">
             {/* Logo */}
             <div className="flex items-center">
-              <Link to="/" className="flex items-center gap-3 group">
-                <div className="p-2.5 bg-pastel-green rounded-2xl group-hover:scale-105 transition-transform duration-300">
-                  <Baby className="h-7 w-7 text-brand-green group-hover-kids-wiggle" />
-                </div>
-                <div className="flex flex-col">
-                  <span className="text-2xl font-black text-brand-green tracking-tight leading-none">
-                    Leelou<span className="text-brand-orange">Baby</span>
-                  </span>
-                  <span className="text-[10px] text-gray-400 font-bold uppercase tracking-wider mt-0.5">
-                    Premium Baby Food
-                  </span>
-                </div>
+              <Link to="/" className="flex items-center gap-2 group">
+                <img
+                  src="/logo.jpg"
+                  alt="Leelou Baby Food logo"
+                  className="h-14 w-auto object-contain group-hover:scale-105 transition-transform duration-300 rounded-xl"
+                />
               </Link>
             </div>
 
@@ -156,12 +150,11 @@ export default function Layout() {
             {/* Column 1: Brand details & Newsletter */}
             <div className="lg:col-span-2 space-y-6">
               <div className="flex items-center gap-3">
-                <div className="p-2 bg-white rounded-xl shadow-md">
-                  <Baby className="h-6 w-6 text-brand-green" />
-                </div>
-                <span className="text-2xl font-black tracking-tight text-white">
-                  Leelou<span className="text-brand-orange">Baby</span>
-                </span>
+                <img
+                  src="/logo.jpg"
+                  alt="Leelou Baby Food logo"
+                  className="h-14 w-auto object-contain rounded-xl bg-white p-1 shadow-md"
+                />
               </div>
               <p className="text-sm text-green-100/90 leading-relaxed max-w-sm">
                 Entreprise leader de l'alimentation infantile premium au Cameroun. Des petits pots 100% naturels élaborés sous contrôle nutritionnel strict pour le bien-être de votre bébé.

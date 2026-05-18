@@ -183,10 +183,10 @@ export default function Home() {
 
           <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8">
             {[
-              { name: "Purée Douceur de Carotte", age: "Dès 6 mois", img: "https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=600&auto=format&fit=crop", tag: "Légumes", price: 1500 },
-              { name: "Délice Pomme Banane", age: "Dès 6 mois", img: "https://i.pinimg.com/736x/e0/02/50/e0025097316965cf0e18be4f0e02662b.jpg", tag: "Fruits", price: 1500 },
-              { name: "Riz Cantonnais au Poisson", age: "Dès 8 mois", img: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=600&auto=format&fit=crop", tag: "Plat Complet", price: 2000 },
-              { name: "Bouillie Nutritive Maïs", age: "Dès 6 mois", img: "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?q=80&w=600&auto=format&fit=crop", tag: "Bouillie", price: 1200 },
+              { name: "Méli-mélo Leelou", age: "Dès 6 mois", img: encodeURI("/img leelou/leelou meli melo.jpg"), tag: "Mix", price: 1500 },
+              { name: "Yaourt Mangue Leelou", age: "Dès 6 mois", img: encodeURI("/img leelou/leelou taourt mangue.jpg"), tag: "Fruits", price: 1500 },
+              { name: "Leelou Thon", age: "Dès 8 mois", img: encodeURI("/img leelou/leelou thon.jpg"), tag: "Plat Complet", price: 2000 },
+              { name: "Leelou Velouté Melon", age: "Dès 6 mois", img: encodeURI("/img leelou/leelou velout‚ melon.jpg"), tag: "Bouillie", price: 1200 },
             ].map((product, i) => (
               <div 
                 key={i} 

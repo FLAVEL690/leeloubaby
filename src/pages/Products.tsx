@@ -2,13 +2,13 @@ import { useState } from 'react';
 import { ShoppingCart, Filter, Search, ChevronRight, Info, Plus, Minus, ArrowUpDown } from 'lucide-react';
 
 const PRODUCTS = [
-  { id: 1, name: "Purée Douceur de Carotte", category: "Légumes", age: "Dès 6 mois", price: 1500, img: "https://images.unsplash.com/photo-1547592166-23ac45744acd?q=80&w=600&auto=format&fit=crop", desc: "100% carottes douces de l'Ouest Cameroun, cuites doucement à la vapeur." },
-  { id: 2, name: "Délice Pomme Banane", category: "Fruits", age: "Dès 6 mois", price: 1500, img: "https://i.pinimg.com/736x/e0/02/50/e0025097316965cf0e18be4f0e02662b.jpg", desc: "Compote lisse de pommes croquantes et de bananes douces mûries au soleil." },
-  { id: 3, name: "Riz Cantonnais au Poisson", category: "Plat Complet", age: "Dès 8 mois", price: 2000, img: "https://images.unsplash.com/photo-1512621776951-a57141f2eefd?q=80&w=600&auto=format&fit=crop", desc: "Riz savoureux mijoté avec du filet de poisson blanc frais et des petits pois." },
-  { id: 4, name: "Bouillie Nutritive Maïs", category: "Bouillie", age: "Dès 6 mois", price: 1200, img: "https://images.unsplash.com/photo-1543339308-43e59d6b73a6?q=80&w=600&auto=format&fit=crop", desc: "Céréales de maïs blanc enrichies pour un apport énergétique journalier complet." },
-  { id: 5, name: "Purée Patate Douce", category: "Légumes", age: "Dès 6 mois", price: 1500, img: "https://images.unsplash.com/photo-1476718406336-bb5a9690ee2a?q=80&w=600&auto=format&fit=crop", desc: "Patates douces sélectionnées cuites sous vide pour conserver les sucres sains naturels." },
-  { id: 6, name: "Petit Pot Rôti Légumes", category: "Plat Complet", age: "Dès 10 mois", price: 2200, img: "https://images.unsplash.com/photo-1546069901-ba9599a7e63c?q=80&w=600&auto=format&fit=crop", desc: "Courgettes, carottes et pommes de terre fondantes pour stimuler la mastication." },
-  { id: 7, name: "Pack Découverte Leelou", category: "Packs Bébé", age: "Dès 6 mois", price: 7000, img: "https://images.unsplash.com/photo-1543362906-acfc16c67564?q=80&w=600&auto=format&fit=crop", desc: "Assortiment d'excellence de 5 petits pots variés pour initier la diversification." },
+  { id: 1, name: "Méli-mélo Leelou", category: "Légumes", age: "Dès 6 mois", price: 1500, img: encodeURI("/img leelou/leelou meli melo.jpg"), desc: "100% carottes douces de l'Ouest Cameroun, cuites doucement à la vapeur." },
+  { id: 2, name: "Yaourt Mangue Leelou", category: "Fruits", age: "Dès 6 mois", price: 1500, img: encodeURI("/img leelou/leelou taourt mangue.jpg"), desc: "Compote lisse de pommes croquantes et de bananes douces mûries au soleil." },
+  { id: 3, name: "leelou thon", category: "Plat Complet", age: "Dès 8 mois", price: 2000, img: encodeURI("/img leelou/leelou thon.jpg"), desc: "Riz savoureux mijoté avec du filet de poisson blanc frais et des petits pois." },
+  { id: 4, name: "leelou velout melon", category: "Bouillie", age: "Dès 6 mois", price: 1200, img: encodeURI("/img leelou/leelou velout‚ melon.jpg"), desc: "Céréales de maïs blanc enrichies pour un apport énergétique journalier complet." },
+  { id: 5, name: "leelou ratatouille", category: "Légumes", age: "Dès 6 mois", price: 1500, img: encodeURI("/img leelou/leelou ratatouille.jpg"), desc: "Patates douces sélectionnées cuites sous vide pour conserver les sucres sains naturels." },
+  { id: 6, name: "leelou poulet", category: "Plat Complet", age: "Dès 10 mois", price: 2200, img: encodeURI("/img leelou/leelou pouelet.jpg"), desc: "Courgettes, carottes et pommes de terre fondantes pour stimuler la mastication." },
+  
 ];
 
 const CATEGORIES = ["Toutes", "Fruits", "Légumes", "Plat Complet", "Bouillie", "Packs Bébé"];
@@ -20,7 +20,7 @@ export default function Products() {
   
   // Track quantity per product ID
   const [quantities, setQuantities] = useState<Record<number, number>>({
-    1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1, 7: 1
+    1: 1, 2: 1, 3: 1, 4: 1, 5: 1, 6: 1
   });
 
   const handleIncrement = (id: number) => {
